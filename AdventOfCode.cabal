@@ -54,6 +54,11 @@ common shared-properties
     -- hs-source-dirs:   app
     -- default-language: Haskell2010
 
+executable Advent26
+    import:           warnings ,
+                      shared-properties
+    main-is:          Main26.hs
+
 executable Advent25
     import:           warnings ,
                       shared-properties

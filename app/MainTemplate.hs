@@ -10,6 +10,7 @@ module Main where
 -- import MyParser ( GridMap, readGrid, chunks )
 -- import MyGrid (Pos, Size, DirVec, GridMapCore,
 --                readGrid, addDir, isValidPos, chunks, showGrid, getValMap, allDir)
+-- import qualified MyGrid as MG
 -- import qualified MyCache as MC
 -- import qualified MySolver as MS
 -- ****** MyUtils: countTrue, groupLines
@@ -26,10 +27,11 @@ module Main where
 -- ****** Data.IntSet: fromList, toList, split
 -- import qualified Dat.IntSet as IS
 -- import qualified Data.Map as Map
+-- import qualified Data.IntMap.Strict as IMap
 -- import qualified Data.Set as Set
 -- import qualified Data.Vector as V
 -- import qualified Linear.V2 as LV
--- ****** Data.List: find, sortOn, groupBy, sort, group, delete, (\\), foldl', elemIndex
+-- ****** Data.List: find, sortOn, groupBy, sort, sortBy, group, delete, (\\), foldl', elemIndex
 --                   intercalate, transpose, partition
 -- ****** Data.List.Extra: splitOn
 -- import Data.Time.Clock.POSIX ( getPOSIXTime )
@@ -57,12 +59,12 @@ import System.Environment (getArgs)
 main :: IO ()
 main = do
   putStrLn "********************************************************************************"
-  putStrLn "** Advent 2021 - Day xx Part - & -                                          **"
+  putStrLn "** Advent 2026 - Day xx Part - & -                                          **"
   putStrLn "********************************************************************************"
 
   args <- getArgs
   content <- case args of
-        [fileName] -> readFile ("Input21/" ++ fileName ++ ".txt")
+        [fileName] -> readFile ("Input26/" ++ fileName ++ ".txt")
         _ -> error "Error: prog need <fileName>.txt"
   -- content <- readFile "Input21/inputxx.txt"
   -- content <- readFile "Input21/testxx_1.txt"

@@ -155,3 +155,8 @@ advent25_10bis: try using SBV solver, but need "z3" by default
 advent25_10ter: use GaussElimination, (debug in Monad in MySolver.hs)
 advent25_11: count paths in graph => SMART traverse, evalState, recursive structure. TODO FlexibleContext
 advent25_12: fits shapes on grid, but in fact just naively compare places and occupancy
+
+** 2026
+advent26_01: sort Int and get 3 elems
+advent26_02: compute hop length in repeated String, using `mod`
+advent26_03: find square and rotated squares in discrete grid
