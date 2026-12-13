@@ -160,3 +160,4 @@ advent25_12: fits shapes on grid, but in fact just naively compare places and oc
 advent26_01: sort Int and get 3 elems
 advent26_02: compute hop length in repeated String, using `mod`
 advent26_03: find square and rotated squares in discrete grid
+advent26_04: find repeated sem-constrained patterns in string.

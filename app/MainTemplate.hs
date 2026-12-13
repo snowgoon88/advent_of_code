@@ -33,7 +33,7 @@ module Main where
 -- import qualified Linear.V2 as LV
 -- ****** Data.List: find, sortOn, groupBy, sort, sortBy, group, delete, (\\), foldl', elemIndex
 --                   intercalate, transpose, partition
--- ****** Data.List.Extra: splitOn
+-- ****** Data.List.Extra: splitOn, chunksOf
 -- import Data.Time.Clock.POSIX ( getPOSIXTime )
 -- import Data.Char ( ord )
 -- import Debug.Trace ( trace, traceM )
